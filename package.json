@@ -1,0 +1,15 @@
+{
+  "name": "cosecha-ruta",
+  "version": "2.0.0",
+  "description": "Cosecha Ruta: interfaz React + API REST (Node.js y Express) para la Ruta de la Cosecha de la región Valdesia",
+  "main": "server.js",
+  "scripts": {
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "start": "node server.js",
+    "test": "node test.js",
+    "dev:server": "node server.js",
+    "dev:client": "npm --prefix client run dev"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
