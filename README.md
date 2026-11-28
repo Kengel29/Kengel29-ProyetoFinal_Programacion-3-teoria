@@ -104,4 +104,4 @@ Enlace «Saltar al contenido», navegación con `aria-current`, diálogos nativo
 - Documento PDF y presentación final: carpeta `docs/`.
 
 ## Integrantes
-Kendri Tatis 100263465 · Rodolfo Starlyn Espinal Hilario 100100513 · Aneudy de la Cruz 100465614 · César Adrián Aybar Montes De Oca 100692670
+Kendri Tatis 100263465 · Rodolfo Starlyn Espinal Hilario 100100513 · César Adrián Aybar Montes De Oca 100692670
