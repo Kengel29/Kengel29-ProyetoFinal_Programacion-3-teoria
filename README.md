@@ -2,8 +2,8 @@ Cosecha Ruta · React + API REST (Node.js y Express)
 
 Plataforma web para seguir la Ruta de la Cosecha de la región Valdesia (San Cristóbal, Peravia y San José de Ocoa): qué se cosecha, dónde, cuándo y cómo está el estado de las carreteras.
 
-Repositorio: https://github.com/Kengel29/Kengel29-ProyetoFinal_Programacion-3-teoria
-Aplicación desplegada: https://kengel29-proyetofinal-programacion-3.onrender.com
+- Repositorio: https://github.com/Kengel29/Kengel29-ProyetoFinal_Programacion-3-teoria
+- Aplicación desplegada: https://kengel29-proyetofinal-programacion-3.onrender.com
 
 Render (plan gratuito) duerme el servicio tras un rato sin uso: la primera carga puede tardar de 30 a 60 segundos.
 
