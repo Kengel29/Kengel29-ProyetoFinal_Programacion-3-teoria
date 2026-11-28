@@ -2,8 +2,8 @@
 
 Plataforma web para seguir la **Ruta de la Cosecha** de la región Valdesia (San Cristóbal, Peravia y San José de Ocoa): qué se cosecha, dónde, cuándo y cómo está el estado de las carreteras.
 
-- **Repositorio: https://github.com/Kengel29/Kengel29-ProyetoFinal_Programacion-3-teoria
-- **Aplicación desplegada: https://kengel29-proyetofinal-programacion-3.onrender.com)
+- Repositorio: https://github.com/Kengel29/Kengel29-ProyetoFinal_Programacion-3-teoria
+- Aplicación desplegada: https://kengel29-proyetofinal-programacion-3.onrender.com
 ## Flujo de la aplicación
 `Usuario → interfaz React → API REST (Express) → datos (archivo JSON) → respuesta JSON → actualización de la interfaz`
 
